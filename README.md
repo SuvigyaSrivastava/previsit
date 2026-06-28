@@ -5,7 +5,7 @@
 PreVisit is an AI-powered pre-screening system that captures patient medical history during the appointment booking call itself. By the time a patient walks into the clinic, the doctor already has a structured brief with urgency triage on screen.
 
 **🔗 Live demo:** [https://previsit.vercel.app](https://previsit.vercel.app)
-**🎥 Demo video:** [Watch on Drive](#) *(replace with your Drive/YouTube link)*
+**🎥 Demo video:** 
 **💻 Backend:** [https://previsit-backend.onrender.com](https://previsit-backend.onrender.com)
 
 > ⚠ **Note:** The backend runs on Render's free tier and sleeps after 15 minutes of inactivity. The first request after a long idle period takes ~30 seconds to wake up. Subsequent requests are instant.
